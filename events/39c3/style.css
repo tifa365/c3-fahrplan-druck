@@ -472,6 +472,7 @@ a {
   .time-range {
     grid-column: 1 / -1;
     padding: 0.5rem;
+    text-align: center;
   }
 
   /* Legend lesbarer */
