@@ -405,7 +405,7 @@ a {
     grid-template-columns: var(--grid-cols-content);
     align-items: stretch;
     padding: 0;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid #000;
     width: 100%;
   }
 
