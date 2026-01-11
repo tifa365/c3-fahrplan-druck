@@ -431,7 +431,8 @@ a {
 
   .time {
     background: #e8e8e8;
-    text-align: center;
+    text-align: left;
+    padding: 0.5rem 0 0.5rem 0.25rem;
   }
 
   .trains {
