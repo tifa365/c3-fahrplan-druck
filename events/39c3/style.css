@@ -425,6 +425,11 @@ a {
     gap: 4px;
   }
 
+  .train-number,
+  .destination {
+    font-size: 16px;
+  }
+
   .time-range-group {
     width: 100%;
   }
