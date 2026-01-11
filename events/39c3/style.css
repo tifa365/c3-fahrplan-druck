@@ -342,8 +342,8 @@ a {
 @media screen and (max-width: 768px) {
   /* CSS-Variablen und Body für Mobile zurücksetzen */
   :root {
-    --grid-cols-header: 55px 80px 1fr 30px;
-    --grid-cols-content: 55px 80px 1fr 30px;
+    --grid-cols-header: 55px 75px 1fr 55px;
+    --grid-cols-content: 55px 85px 1fr 30px;
   }
 
   *, *::before, *::after {
@@ -398,6 +398,12 @@ a {
     grid-template-columns: var(--grid-cols-header);
     font-size: 0.85rem;
     width: 100%;
+    line-height: 1.2;
+  }
+
+  .column-headers .col-platform {
+    display: block;
+    text-align: left;
   }
 
   /* Departure-Rows als einzelne Spalte */
