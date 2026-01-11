@@ -342,8 +342,8 @@ a {
 @media screen and (max-width: 768px) {
   /* CSS-Variablen und Body für Mobile zurücksetzen */
   :root {
-    --grid-cols-header: 60px 75px 1fr 35px;
-    --grid-cols-content: 60px 75px 1fr 35px;
+    --grid-cols-header: 55px 80px 1fr 30px;
+    --grid-cols-content: 55px 80px 1fr 30px;
   }
 
   *, *::before, *::after {
@@ -411,9 +411,13 @@ a {
 
   .time,
   .trains,
-  .route,
-  .row-number {
+  .route {
     padding: 0.5rem;
+    vertical-align: top;
+  }
+
+  .row-number {
+    padding: 0.5rem 0.25rem;
     vertical-align: top;
   }
 
