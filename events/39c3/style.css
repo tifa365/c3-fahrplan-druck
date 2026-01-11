@@ -342,8 +342,8 @@ a {
 @media screen and (max-width: 768px) {
   /* CSS-Variablen und Body für Mobile zurücksetzen */
   :root {
-    --grid-cols-header: 60px 70px 1fr 40px;
-    --grid-cols-content: 60px 70px 1fr 40px;
+    --grid-cols-header: 55px 75px 1fr 35px;
+    --grid-cols-content: 55px 75px 1fr 35px;
   }
 
   *, *::before, *::after {
@@ -386,7 +386,7 @@ a {
     display: none;
   }
   .column-headers {
-    grid-template-columns: 60px 70px 1fr 40px;
+    grid-template-columns: var(--grid-cols-header);
     font-size: 0.85rem;
   }
 
@@ -400,7 +400,7 @@ a {
 
   .departure-row {
     display: grid;
-    grid-template-columns: 60px 70px 1fr 40px;
+    grid-template-columns: var(--grid-cols-content);
     align-items: stretch;
     padding: 0;
     border-bottom: 1px solid #ccc;
