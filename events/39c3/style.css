@@ -342,8 +342,8 @@ a {
 @media screen and (max-width: 768px) {
   /* CSS-Variablen und Body für Mobile zurücksetzen */
   :root {
-    --grid-cols-header: 55px 75px 1fr 35px;
-    --grid-cols-content: 55px 75px 1fr 35px;
+    --grid-cols-header: 60px 75px 1fr 35px;
+    --grid-cols-content: 60px 75px 1fr 35px;
   }
 
   *, *::before, *::after {
@@ -381,6 +381,7 @@ a {
   .column-headers-wrapper {
     display: block;
     width: 100%;
+    padding: 0 0.5rem;
   }
   .column-headers-wrapper .column-headers:not(:first-child) {
     display: none;
@@ -388,13 +389,14 @@ a {
   .column-headers {
     grid-template-columns: var(--grid-cols-header);
     font-size: 0.85rem;
+    width: 100%;
   }
 
   /* Departure-Rows als einzelne Spalte */
   .departure-table {
     display: block;
     column-count: 1;
-    padding: 0.5rem;
+    padding: 0.5rem 0.5rem 0;
     width: 100%;
   }
 
@@ -404,6 +406,7 @@ a {
     align-items: stretch;
     padding: 0;
     border-bottom: 1px solid #ccc;
+    width: 100%;
   }
 
   .time,
@@ -416,6 +419,7 @@ a {
 
   .time {
     background: #e8e8e8;
+    text-align: center;
   }
 
   .trains {
