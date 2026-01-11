@@ -376,8 +376,13 @@ a {
     margin-bottom: 1rem;
   }
 
+  .title-label {
+    font-size: 1.3rem;
+  }
+
   .station-name {
     word-break: break-word;
+    font-size: 1.3rem;
   }
 
   /* Nur eine Spaltenüberschrift zeigen */
